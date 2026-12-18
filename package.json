@@ -1,6 +1,6 @@
 {
 	"name": "fldrr-web-sdk",
-	"version": "1.0.0",
+	"version": "0.1.0",
 	"description": "A lieghtweight TS Web SDK for Folderr",
 	"main": "dist/index.js",
 	"types": "src/index.ts",
@@ -25,8 +25,38 @@
 	"dependencies": {
 		"zod": "^4.6.7"
 	},
+	"exports": {
+		"./auth": {
+			"types": "./src/auth.ts",
+			"import": "./dist/auth.js"
+		},
+		".": {
+			"types": "./src/index.ts",
+			"import": "./dist/index.js"
+		}
+	},
 	"devDependencies": {
 		"@biomejs/biome": "^2.6.3",
 		"typescript": "^5.5.4"
+	},
+	"peerDependencies": {
+		"@better-auth/api-key": "^1.7.30",
+		"@better-auth/core": "^1.7.30",
+		"@folderr-dev/better-auth-soft-deletions": "^0.1.0",
+		"better-auth": "^1.7.30"
+	},
+	"peerDependenciesMeta": {
+		"@better-auth/api-key": {
+			"optional": true
+		},
+		"@better-auth/core": {
+			"optional": true
+		},
+		"@folderr-dev/better-auth-soft-deletions": {
+			"optional": true
+		},
+		"better-auth": {
+			"optional": true
+		}
 	}
 }
