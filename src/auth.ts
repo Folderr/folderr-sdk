@@ -1,5 +1,5 @@
 import { apiKeyClient } from "@better-auth/api-key/client";
-import { type BetterAuthClientOptions } from "@better-auth/core";
+import { type BetterAuthClientOptions } from "better-auth";
 import { softUserDeletionClient } from "@folderr-dev/better-auth-soft-deletions/client";
 import {
 	type AdminClientOptions,
